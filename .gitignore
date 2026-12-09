@@ -1,0 +1,17 @@
+# Unity
+KotaBersih_Unity/[Ll]ibrary/
+KotaBersih_Unity/[Tt]emp/
+KotaBersih_Unity/[Oo]bj/
+KotaBersih_Unity/[Ll]ogs/
+KotaBersih_Unity/[Uu]ser[Ss]ettings/
+KotaBersih_Unity/.vs/
+KotaBersih_Unity/*.csproj
+KotaBersih_Unity/*.sln
+KotaBersih_Unity/*.suo
+KotaBersih_Unity/*.user
+# Build debug info (tidak perlu dibagikan)
+Build/*_BurstDebugInformation_DoNotShip/
+Build/*_BackUpThisFolder_ButDontShipItWithYourGame/
+build.log
+push.log
+shots.log
